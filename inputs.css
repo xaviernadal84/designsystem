@@ -1,0 +1,67 @@
+/* GLIM/components/inputs/inputs.css — requiere tokens.css */
+
+/* ── Input base ── */
+.input-group { display: flex; flex-direction: column; gap: 6px; }
+.input-label { font-size: 13px; font-weight: 600; color: var(--neutral-400); font-family: var(--font); }
+.input-hint  { font-size: 11px; color: var(--neutral-100); }
+
+.input {
+  font-family: var(--font); font-size: 14px;
+  color: var(--neutral-500); background: var(--bg-card);
+  border: 1.5px solid var(--border); border-radius: var(--radius-md);
+  padding: 9px 12px; outline: none; width: 100%;
+  transition: border-color .15s, box-shadow .15s;
+}
+.input:focus        { border-color: var(--neutral-400); box-shadow: 0 0 0 3px rgba(55,65,81,.08); }
+.input.error        { border-color: var(--red-400); }
+.input.error:focus  { box-shadow: 0 0 0 3px rgba(239,68,68,.10); }
+.input.success      { border-color: var(--green-400); }
+.input.success:focus{ box-shadow: 0 0 0 3px rgba(34,197,94,.10); }
+.input:disabled     { background: var(--neutral-5); border-color: var(--neutral-25); cursor: not-allowed; }
+.input::placeholder { color: var(--neutral-50); }
+
+/* Error message */
+.input-error-msg { font-size: 12px; color: var(--red-500); margin-top: 4px; }
+
+/* ── With icon ── */
+.input-with-icon             { position: relative; }
+.input-with-icon .input      { padding-left: 36px; }
+.input-with-icon .input-icon { position: absolute; left: 10px; top: 50%; transform: translateY(-50%); color: var(--neutral-100); font-size: 15px; pointer-events: none; }
+.input-with-icon .input-icon-right { position: absolute; right: 10px; top: 50%; transform: translateY(-50%); color: var(--neutral-100); font-size: 15px; cursor: pointer; }
+
+/* ── Floating label (Login) ── */
+.input-float         { position: relative; margin-bottom: 12px; }
+.input-float input   { width: 100%; background: var(--neutral-10); border: 1.5px solid transparent; border-radius: var(--radius-md); padding: 22px 14px 8px; font-family: var(--font); font-size: 15px; color: var(--neutral-500); outline: none; transition: border-color .15s; }
+.input-float input:focus   { border-color: var(--neutral-400); background: var(--neutral-5); }
+.input-float label   { position: absolute; top: 8px; left: 14px; font-size: 11px; font-weight: 600; color: var(--neutral-100); pointer-events: none; }
+.input-float .input-eye { position: absolute; right: 14px; top: 50%; transform: translateY(-50%); color: var(--neutral-200); cursor: pointer; font-size: 18px; }
+
+/* ── Select ── */
+.select {
+  font-family: var(--font); font-size: 14px; color: var(--neutral-500);
+  background: var(--bg-card); border: 1.5px solid var(--border);
+  border-radius: var(--radius-md); padding: 9px 32px 9px 12px;
+  outline: none; appearance: none; cursor: pointer; min-width: 140px;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='M1 1l5 5 5-5' stroke='%236B7280' stroke-width='1.5' fill='none' stroke-linecap='round'/%3E%3C/svg%3E");
+  background-repeat: no-repeat; background-position: right 10px center;
+  transition: border-color .15s;
+}
+.select:focus { border-color: var(--neutral-400); }
+
+/* ── Checkbox ── */
+.checkbox-group { display: flex; align-items: center; gap: 8px; cursor: pointer; }
+.checkbox { width: 18px; height: 18px; border: 2px solid var(--border); border-radius: 4px; display: flex; align-items: center; justify-content: center; flex-shrink: 0; transition: all .15s; background: var(--bg-card); }
+.checkbox.checked { background: var(--neutral-600); border-color: var(--neutral-600); color: white; font-size: 11px; }
+
+/* ── Toggle switch ── */
+.toggle { width: 44px; height: 24px; border-radius: 12px; position: relative; cursor: pointer; flex-shrink: 0; transition: background .2s; background: var(--neutral-100); }
+.toggle.on { background: var(--neutral-600); }
+.toggle::after { content: ''; position: absolute; width: 18px; height: 18px; border-radius: 50%; background: white; top: 3px; left: 3px; transition: transform .2s; box-shadow: 0 1px 3px rgba(0,0,0,.2); }
+.toggle.on::after { transform: translateX(20px); }
+
+/* ── Search bar ── */
+.search-bar { display: flex; align-items: center; background: var(--bg-card); border: 1.5px solid var(--border); border-radius: var(--radius-md); padding: 8px 12px; gap: 8px; transition: border-color .15s; min-width: 220px; }
+.search-bar:focus-within { border-color: var(--neutral-300); }
+.search-bar input { border: none; outline: none; font-family: var(--font); font-size: 13px; color: var(--neutral-400); background: transparent; flex: 1; }
+.search-bar input::placeholder { color: var(--neutral-50); }
+.search-bar .icon { color: var(--neutral-100); font-size: 14px; }

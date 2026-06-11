@@ -1,0 +1,25 @@
+/*
+ * GLIM Design System — index.css
+ * ─────────────────────────────────────────────
+ * Importación única para usar todo el sistema.
+ *
+ * Uso:
+ *   <link rel="stylesheet" href="path/to/glim-ds/index.css">
+ *
+ * O bien, importar solo los componentes necesarios:
+ *   <link rel="stylesheet" href="tokens/tokens.css">
+ *   <link rel="stylesheet" href="components/buttons/buttons.css">
+ */
+
+/* 1. Tokens — SIEMPRE primero */
+@import './tokens/tokens.css';
+
+/* 2. Componentes base */
+@import './components/buttons/buttons.css';
+@import './components/badges/badges.css';
+@import './components/inputs/inputs.css';
+@import './components/cards/cards.css';
+@import './components/table/table.css';
+@import './components/navigation/navigation.css';
+@import './components/stepper/stepper.css';
+@import './components/modal/modal.css';

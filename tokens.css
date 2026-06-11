@@ -1,0 +1,113 @@
+/*
+ * GLIM Design System — Tokens
+ * ─────────────────────────────────────────────
+ * Archivo central de variables CSS.
+ * Todos los componentes importan este archivo.
+ * NO editar valores en los componentes individuales —
+ * hacer todos los cambios aquí.
+ */
+
+@import url('https://fonts.googleapis.com/css2?family=Work+Sans:wght@700;800&family=Inter:wght@300;400;500;600;700&display=swap');
+
+:root {
+
+  /* ─── Neutral ─────────────────────────── */
+  --neutral-5:   #F9FAFB;   /* bg-page hover, table row hover */
+  --neutral-10:  #F3F4F6;   /* input bg, tab activo, skeleton */
+  --neutral-25:  #EAECF0;   /* bordes suaves */
+  --neutral-50:  #D1D5DB;   /* placeholders, íconos desactivados */
+  --neutral-100: #9CA3AF;   /* texto terciario, labels tabla */
+  --neutral-200: #6B7280;   /* texto secundario, emails */
+  --neutral-300: #4B5563;   /* texto nav, íconos */
+  --neutral-400: #374151;   /* texto de cuerpo */
+  --neutral-500: #1F2937;   /* texto principal */
+  --neutral-600: #111827;   /* headings fuertes */
+  --neutral-700: #1A2332;   /* azul pizarra oscuro */
+  --neutral-800: #0F1623;   /* casi negro con tinte azul */
+  --neutral-900: #080C12;   /* negro profundo — botones primarios */
+
+  /* ─── Green — Brand Primary ──────────── */
+  --green-50:  #DCFCE7;
+  --green-100: #BBF7D0;
+  --green-200: #86EFAC;   /* connector stepper done */
+  --green-300: #4ADE80;   /* status en cards dark */
+  --green-400: #22C55E;   /* dot Activo */
+  --green-500: #16A34A;   /* botón verde, saldos, step done */
+  --green-600: #15803D;   /* hover botón verde */
+  --green-700: #166534;
+
+  /* ─── Blue — Accent ──────────────────── */
+  --blue-100: #DBEAFE;
+  --blue-400: #3B82F6;
+  --blue-600: #2563EB;
+
+  /* ─── Status ─────────────────────────── */
+  --orange-400: #FB923C;  /* Pago en proceso, Pendiente activación */
+  --orange-500: #F97316;
+  --yellow-400: #FACC15;  /* Orden en curso */
+  --yellow-500: #EAB308;
+  --red-400:    #F87171;  /* Error UI (input/banner) — NUNCA para números */
+  --red-500:    #EF4444;  /* Acciones destructivas — NUNCA para números */
+
+  /* ─── Semánticos ─────────────────────── */
+  --color-negative: var(--neutral-900); /* Números negativos — nunca rojo */
+
+  /* ─── Superficies ────────────────────── */
+  --bg-page:      #F5F6F8;
+  --bg-card:      #FFFFFF;
+  --bg-sidebar:   #FFFFFF;
+  --border:       #E5E7EB;
+  --border-focus: #16A34A;
+
+  /* ─── Tipografía ─────────────────────── */
+  --font:         'Inter', sans-serif;
+  --font-heading: 'Work Sans', sans-serif;
+
+  /* ─── Sombras ────────────────────────── */
+  --shadow-sm: 0 1px 2px rgba(0,0,0,.05);
+  --shadow-md: 0 4px 12px rgba(0,0,0,.08);
+  --shadow-lg: 0 8px 24px rgba(0,0,0,.10);
+
+  /* ─── Radius ─────────────────────────── */
+  --radius-sm:   6px;
+  --radius-md:   10px;
+  --radius-lg:   16px;
+  --radius-xl:   20px;
+  --radius-full: 9999px;
+  --radius-btn:  62px;  /* Exclusivo para botones — valor exacto de Figma */
+
+  /* ─── Spacing (base 4px) ─────────────── */
+  --space-1:  4px;
+  --space-2:  8px;
+  --space-3:  12px;
+  --space-4:  16px;
+  --space-5:  20px;
+  --space-6:  24px;
+  --space-8:  32px;
+  --space-10: 40px;
+  --space-12: 48px;
+}
+
+/* ─── Reset base ─────────────────────────── */
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  font-family: var(--font);
+  background: var(--bg-page);
+  color: var(--neutral-500);
+  font-size: 14px;
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1, h2, h3 { font-family: var(--font-heading); }
+
+/* ─── Utility classes ────────────────────── */
+.body-md-semi   { font-size: 16px; font-weight: 600; line-height: 24px; }
+.body-md-medium { font-size: 16px; font-weight: 500; line-height: 24px; }
+.body-md        { font-size: 16px; font-weight: 400; line-height: 24px; }
+.body-sm-medium { font-size: 14px; font-weight: 600; line-height: 20px; }
+.body-sm        { font-size: 14px; font-weight: 400; line-height: 20px; }
+.caption-md-medium { font-size: 12px; font-weight: 600; line-height: 16px; }
+.caption-md     { font-size: 12px; font-weight: 400; line-height: 16px; }
+.caption-sm     { font-size: 10px; font-weight: 400; line-height: 14px; }

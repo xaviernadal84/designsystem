@@ -1,0 +1,47 @@
+/* GLIM/components/cards/cards.css — requiere tokens.css */
+
+/* ── Base card ── */
+.card    { background: var(--bg-card); border-radius: var(--radius-lg); border: 1px solid var(--border); padding: 24px; box-shadow: var(--shadow-sm); }
+.card-sm { padding: 16px; border-radius: var(--radius-md); }
+.card-dark { background: #1A1D23; border-color: #2A2D35; color: #E5E7EB; }
+
+/* ── Setting row (Configuración) ── */
+.setting-card              { background: var(--bg-card); border: 1px solid var(--border); border-radius: var(--radius-lg); overflow: hidden; margin-bottom: 4px; }
+.setting-row               { display: flex; align-items: flex-start; gap: 16px; padding: 20px; }
+.setting-icon              { width: 40px; height: 40px; background: var(--neutral-10); border-radius: var(--radius-sm); display: flex; align-items: center; justify-content: center; font-size: 18px; flex-shrink: 0; margin-top: 2px; }
+.setting-body              { flex: 1; }
+.setting-title             { font-size: 14px; font-weight: 600; color: var(--neutral-500); margin-bottom: 4px; }
+.setting-desc              { font-size: 13px; color: var(--neutral-200); line-height: 1.5; }
+.setting-link              { font-size: 13px; color: var(--neutral-400); text-decoration: underline; cursor: pointer; margin-top: 6px; display: inline-block; }
+.setting-action            { flex-shrink: 0; display: flex; align-items: center; gap: 8px; margin-top: 2px; }
+.setting-footer            { background: var(--neutral-5); border-top: 1px solid var(--border); padding: 12px 20px; font-size: 13px; color: var(--neutral-200); }
+.setting-footer a          { color: var(--neutral-400); font-weight: 600; text-decoration: underline; cursor: pointer; }
+
+/* ── Summary box (checkout lateral) ── */
+.summary-box               { background: var(--bg-card); border: 1px solid var(--border); border-radius: var(--radius-lg); padding: 20px; width: 260px; box-shadow: var(--shadow-sm); }
+.summary-title             { font-size: 16px; font-weight: 700; color: var(--neutral-500); margin-bottom: 16px; }
+.summary-row               { display: flex; justify-content: space-between; align-items: center; padding: 6px 0; font-size: 13px; }
+.summary-row .label        { color: var(--neutral-200); }
+.summary-row .value        { font-weight: 600; color: var(--neutral-400); }
+.summary-divider           { border: none; border-top: 1px solid var(--border); margin: 10px 0; }
+.summary-total             { font-size: 15px; font-weight: 700; color: var(--neutral-600); }
+
+/* ── Saldo bar (GlimGO) ── */
+.saldo-bar                 { display: flex; align-items: center; justify-content: space-between; gap: 16px; background: var(--bg-card); border: 1px solid var(--border); border-radius: var(--radius-lg); padding: 16px 20px; box-shadow: var(--shadow-sm); }
+.saldo-bar-left            { display: flex; align-items: center; gap: 10px; font-size: 15px; font-weight: 600; color: var(--neutral-400); }
+.saldo-bar-amount          { font-size: 22px; font-weight: 700; color: var(--neutral-600); }
+
+/* ── Action card dark (GlimGO) ── */
+.action-card               { background: var(--neutral-600); border-radius: var(--radius-lg); padding: 24px; color: white; flex: 1; min-width: 180px; }
+.action-card-title         { font-size: 16px; font-weight: 700; margin-bottom: 6px; }
+.action-card-desc          { font-size: 13px; color: rgba(255,255,255,.6); margin-bottom: 20px; line-height: 1.5; }
+
+/* ── Profile row (Perfil) ── */
+.profile-row               { display: flex; align-items: center; justify-content: space-between; padding: 16px 0; border-bottom: 1px solid var(--border); gap: 16px; }
+.profile-row:last-of-type  { border-bottom: none; }
+.profile-label             { font-size: 14px; color: var(--neutral-300); }
+.profile-value             { font-size: 14px; color: var(--neutral-500); display: flex; align-items: center; gap: 8px; }
+
+/* ── Destructive link ── */
+.link-destructive          { display: inline-flex; align-items: center; gap: 6px; font-size: 14px; font-weight: 600; color: var(--red-500); text-decoration: none; cursor: pointer; transition: opacity .15s; }
+.link-destructive:hover    { opacity: .75; }
