@@ -1,0 +1,124 @@
+.modal-overlay {
+  align-items: center;
+  background-color: rgba(17, 17, 17, 0.35);
+  display: flex;
+  inset: 0;
+  justify-content: center;
+  opacity: 0;
+  padding: var(--spacings-md);
+  position: fixed;
+  transition: opacity 0.2s ease;
+  z-index: 1000;
+}
+
+.modal-overlay.is-open {
+  opacity: 1;
+}
+
+.modal {
+  background-color: var(--colors-white);
+  border-radius: var(--corners-md);
+  box-shadow: var(--shadows-lg);
+  max-width: 420px;
+  opacity: 0;
+  padding: var(--spacings-xl);
+  position: relative;
+  text-align: center;
+  transform: translateY(12px) scale(0.96);
+  transition:
+    opacity 0.2s ease,
+    transform 0.2s cubic-bezier(0.2, 0.8, 0.2, 1);
+  width: 100%;
+}
+
+.modal.is-open {
+  opacity: 1;
+  transform: translateY(0) scale(1);
+}
+
+.modal-close {
+  align-items: center;
+  background: none;
+  border: none;
+  border-radius: 9999px;
+  color: var(--colors-neutral-500);
+  cursor: pointer;
+  display: inline-flex;
+  height: 32px;
+  justify-content: center;
+  position: absolute;
+  right: var(--spacings-sm);
+  top: var(--spacings-sm);
+  transition: background-color 0.15s ease;
+  width: 32px;
+}
+
+.modal-close:hover {
+  background-color: var(--colors-neutral-100);
+}
+
+.modal-icon {
+  align-items: center;
+  border-radius: 9999px;
+  display: flex;
+  height: 64px;
+  justify-content: center;
+  margin: 0 auto var(--spacings-sm);
+  width: 64px;
+}
+
+.modal-icon-danger {
+  background-color: var(--colors-redlight);
+  color: var(--colors-red);
+}
+
+.modal-icon-success {
+  background-color: var(--colors-greenlight);
+  color: var(--colors-green);
+}
+
+.modal-icon-info {
+  background-color: var(--colors-bluelight);
+  color: var(--colors-blue);
+}
+
+.modal-title {
+  color: var(--colors-neutral-solid);
+  margin-bottom: var(--spacings-xxs);
+}
+
+.modal-description {
+  color: var(--colors-neutral-500);
+  margin-bottom: var(--spacings-md);
+}
+
+.modal-alert {
+  background-color: var(--colors-orangelight);
+  border-radius: var(--corners-sm);
+  margin-bottom: var(--spacings-md);
+  padding: var(--spacings-sm);
+  text-align: left;
+}
+
+.modal-alert-header {
+  align-items: center;
+  color: var(--colors-orange);
+  display: flex;
+  gap: var(--spacings-xxs);
+  margin-bottom: var(--spacings-xxxs);
+}
+
+.modal-alert-body {
+  color: var(--colors-orangedark);
+}
+
+.modal-actions {
+  display: flex;
+  gap: var(--spacings-xs);
+}
+
+.modal-action {
+  border-radius: 9999px;
+  flex: 1;
+  min-width: 0;
+}
